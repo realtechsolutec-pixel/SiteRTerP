@@ -1,0 +1,6 @@
+{
+  "name": "RTerp — Gestão para Assistências Técnicas e Oficinas + IA no WhatsApp",
+  "description": "Sistema completo para Assistências Técnicas, Oficinas e Comércio com Ordem de Serviço, Estoque, PDV, Modo Offline e Atendente Virtual com IA 24h no WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
