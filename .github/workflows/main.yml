@@ -24,9 +24,9 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build do Site (Vite)
-        run: npm run build -- --base=/SiteRTerp/
+        run: npm run build
 
-      - name: Publicar direto na branch gh-pages (Sem usar artefatos)
+      - name: Publicar direto na branch gh-pages
         uses: JamesIves/github-pages-deploy-action@v4
         with:
           folder: dist
